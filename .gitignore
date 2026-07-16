@@ -1,10 +1,23 @@
 node_modules/
 .env
 .env.local
+.env.production
 *.local
 dist/
 dist-ssr/
+
+# Backend
 backend/__pycache__/
+backend/**/__pycache__/
 backend/*.pyc
+backend/**/*.pyc
+
+# Logs
 *.log
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Railway
+.railway/

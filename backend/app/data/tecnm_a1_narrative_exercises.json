@@ -1,0 +1,323 @@
+{
+  "metadata": {
+    "world": "tecnm",
+    "level": "A1",
+    "module": "M01",
+    "subtopic_id": "A1-M01-ST01",
+    "narrative_title": "Alex's First Day at TecNM",
+    "narrative_description": "Alex, a new engineering student, arrives at TecNM campus on his first day. He is looking for Building Z and meets Carlos, his first classmate. Together they navigate the campus, introduce themselves, and discover they share the same schedule.",
+    "characters": {
+      "alex": "New engineering student, first semester, from Monterrey",
+      "carlos": "Classmate from Puebla, friendly and helpful, knows the campus"
+    },
+    "chronological_scenes": [
+      "Scene 1: Alex arrives at the main entrance, nervous and checking his phone for the map",
+      "Scene 2: Alex approaches a security guard and asks for Building Z",
+      "Scene 3: While walking to Building Z, Alex bumps into Carlos near the cafeteria",
+      "Scene 4: Carlos introduces himself and offers to walk together",
+      "Scene 5: They arrive at Building Z, classroom 101, and find their seats"
+    ]
+  },
+  "exercises": {
+    "grammar": [
+      {
+        "id": "NAR-G01",
+        "type": "multiple_choice",
+        "narrative_context": "Alex arrives at the main entrance and looks at his student ID card. He reads his information aloud to remember it.",
+        "question": "Alex reads his ID card: 'I ___ a new student at TecNM.'",
+        "options": ["am", "is", "are"],
+        "answer": "am"
+      },
+      {
+        "id": "NAR-G02",
+        "type": "fill_blank",
+        "narrative_context": "Alex approaches the security guard at the entrance. The guard asks him about his friend who is with him.",
+        "question": "Guard: 'Is that your friend?' Alex: 'No, ___ am alone today.'",
+        "answer": "I"
+      },
+      {
+        "id": "NAR-G03",
+        "type": "multiple_choice",
+        "narrative_context": "The security guard points to Building Z. Alex thanks him and walks toward it. He sees another student walking in the same direction.",
+        "question": "That student ___ also looking for Building Z.",
+        "options": ["am", "is", "are"],
+        "answer": "is"
+      },
+      {
+        "id": "NAR-G04",
+        "type": "unscramble",
+        "narrative_context": "Alex arrives at Building Z and meets Carlos. Carlos asks where Alex is from. Alex replies:",
+        "words": ["I", "am", "from", "Monterrey"],
+        "answer": "I am from Monterrey"
+      },
+      {
+        "id": "NAR-G05",
+        "type": "fill_blank",
+        "narrative_context": "Carlos introduces himself to Alex. He explains where he is from and what he studies.",
+        "question": "Carlos: '___ am Carlos. I am from Puebla. I am an engineering student too.'",
+        "answer": "I"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "NAR-V01",
+        "question": "Lugar donde Alex estudia ingenieria (building on campus).",
+        "answer": "campus"
+      },
+      {
+        "id": "NAR-V02",
+        "question": "Persona que cuida la entrada del TecNM.",
+        "answer": "security guard"
+      },
+      {
+        "id": "NAR-V03",
+        "question": "Nombre del edificio donde Alex tiene clase.",
+        "answer": "Building Z"
+      },
+      {
+        "id": "NAR-V04",
+        "question": "La primera persona que Alex conoce en el campus.",
+        "answer": "classmate"
+      },
+      {
+        "id": "NAR-V05",
+        "question": "Direccion de donde viene Carlos.",
+        "answer": "Puebla"
+      }
+    ],
+    "reading": {
+      "text": "Hi! My name is Alex. I am a new student at TecNM. I am from Monterrey. Today is my first day. I am nervous but excited. I am looking for Building Z. A security guard helps me. He is very nice. I walk to Building Z. I meet a student. His name is Carlos. He is from Puebla. He is also an engineering student. We are classmates now. We are happy. The classroom is in Building Z, room 101. It is a good day.",
+      "questions": [
+        {
+          "id": "NAR-R01",
+          "question": "What is Alex?",
+          "options": ["A teacher", "A new student", "A security guard"],
+          "answer": "A new student"
+        },
+        {
+          "id": "NAR-R02",
+          "question": "Where is Alex from?",
+          "options": ["Puebla", "Monterrey", "Mexico City"],
+          "answer": "Monterrey"
+        },
+        {
+          "id": "NAR-R03",
+          "question": "What is Alex looking for?",
+          "options": ["The cafeteria", "Building Z", "The library"],
+          "answer": "Building Z"
+        },
+        {
+          "id": "NAR-R04",
+          "question": "Who helps Alex find Building Z?",
+          "options": ["Carlos", "A security guard", "A professor"],
+          "answer": "A security guard"
+        },
+        {
+          "id": "NAR-R05",
+          "question": "What is Carlos's name?",
+          "options": ["Alex", "Carlos", "Luis"],
+          "answer": "Carlos"
+        },
+        {
+          "id": "NAR-R06",
+          "question": "Where is Carlos from?",
+          "options": ["Monterrey", "Guadalajara", "Puebla"],
+          "answer": "Puebla"
+        },
+        {
+          "id": "NAR-R07",
+          "question": "What does Carlos study?",
+          "options": ["Medicine", "Engineering", "Teaching"],
+          "answer": "Engineering"
+        },
+        {
+          "id": "NAR-R08",
+          "question": "What room is the classroom?",
+          "options": ["Room 101", "Room 202", "Room 303"],
+          "answer": "Room 101"
+        },
+        {
+          "id": "NAR-R09",
+          "question": "How does Alex feel at the end?",
+          "options": ["Sad", "Nervous", "Happy"],
+          "answer": "Happy"
+        },
+        {
+          "id": "NAR-R10",
+          "question": "Are Alex and Carlos classmates?",
+          "options": ["Yes", "No"],
+          "answer": "Yes"
+        }
+      ]
+    },
+    "listening": {
+      "script": "Alex: Excuse me, where is Building Z? Guard: It is over there, near the cafeteria. Alex: Thank you! Guard: You are welcome. Are you a new student? Alex: Yes, I am. It is my first day. I am from Monterrey. Guard: Welcome to TecNM! Alex walks to Building Z and meets Carlos. Carlos: Hi! Are you looking for Building Z too? Alex: Yes, I am. Carlos: Great! I am Carlos. I am from Puebla. Alex: I am Alex. Nice to meet you! Carlos: Let's go together. The classroom is room 101.",
+      "questions": [
+        {
+          "id": "NAR-L01",
+          "question": "What building is Alex looking for?",
+          "options": ["Building A", "Building Z", "Building X"],
+          "answer": "Building Z"
+        },
+        {
+          "id": "NAR-L02",
+          "question": "Who does Alex ask for directions?",
+          "options": ["A professor", "A security guard", "Carlos"],
+          "answer": "A security guard"
+        },
+        {
+          "id": "NAR-L03",
+          "question": "Where is Building Z located?",
+          "options": ["Near the library", "Near the cafeteria", "Near the gym"],
+          "answer": "Near the cafeteria"
+        },
+        {
+          "id": "NAR-L04",
+          "question": "Is it Alex's first day?",
+          "options": ["Yes", "No"],
+          "answer": "Yes"
+        },
+        {
+          "id": "NAR-L05",
+          "question": "Where is Alex from?",
+          "options": ["Puebla", "Monterrey", "Guadalajara"],
+          "answer": "Monterrey"
+        },
+        {
+          "id": "NAR-L06",
+          "question": "What is the other student's name?",
+          "options": ["Luis", "Carlos", "Miguel"],
+          "answer": "Carlos"
+        },
+        {
+          "id": "NAR-L07",
+          "question": "Where is Carlos from?",
+          "options": ["Monterrey", "Mexico City", "Puebla"],
+          "answer": "Puebla"
+        },
+        {
+          "id": "NAR-L08",
+          "question": "What room number do they go to?",
+          "options": ["101", "202", "303"],
+          "answer": "101"
+        },
+        {
+          "id": "NAR-L09",
+          "question": "Do they go together?",
+          "options": ["Yes", "No"],
+          "answer": "Yes"
+        },
+        {
+          "id": "NAR-L10",
+          "question": "How many people are talking in the story?",
+          "options": ["Two", "Three", "Four"],
+          "answer": "Three"
+        }
+      ]
+    },
+    "speaking": [
+      {
+        "id": "NAR-S01",
+        "prompt": "Introduce yourself like Alex: Say 'I am a new student at TecNM.'"
+      },
+      {
+        "id": "NAR-S02",
+        "prompt": "Tell the guard: 'I am looking for Building Z.'"
+      },
+      {
+        "id": "NAR-S03",
+        "prompt": "Answer the guard: 'I am from Monterrey.'"
+      },
+      {
+        "id": "NAR-S04",
+        "prompt": "Introduce yourself to Carlos: Say 'I am Alex. I am an engineering student.'"
+      },
+      {
+        "id": "NAR-S05",
+        "prompt": "Ask Carlos: 'Are you a student too?'"
+      },
+      {
+        "id": "NAR-S06",
+        "prompt": "Tell Carlos: 'Let's go to room 101.'"
+      },
+      {
+        "id": "NAR-S07",
+        "prompt": "Say to Carlos: 'We are classmates now.'"
+      },
+      {
+        "id": "NAR-S08",
+        "prompt": "Describe how you feel: Say 'I am nervous but excited.'"
+      },
+      {
+        "id": "NAR-S09",
+        "prompt": "Ask: 'Where are you from?'"
+      },
+      {
+        "id": "NAR-S10",
+        "prompt": "Say: 'It is my first day at TecNM.'"
+      }
+    ],
+    "writing": [
+      {
+        "id": "NAR-W01",
+        "type": "unscramble",
+        "words": ["I", "am", "a", "new", "student"],
+        "answer": "I am a new student"
+      },
+      {
+        "id": "NAR-W02",
+        "type": "unscramble",
+        "words": ["am", "I", "from", "Monterrey"],
+        "answer": "I am from Monterrey"
+      },
+      {
+        "id": "NAR-W03",
+        "type": "unscramble",
+        "words": ["is", "Carlos", "my", "classmate"],
+        "answer": "Carlos is my classmate"
+      },
+      {
+        "id": "NAR-W04",
+        "type": "unscramble",
+        "words": ["We", "are", "students", "here"],
+        "answer": "We are students here"
+      },
+      {
+        "id": "NAR-W05",
+        "type": "unscramble",
+        "words": ["is", "He", "from", "Puebla"],
+        "answer": "He is from Puebla"
+      },
+      {
+        "id": "NAR-W06",
+        "type": "unscramble",
+        "words": ["It", "is", "my", "first", "day"],
+        "answer": "It is my first day"
+      },
+      {
+        "id": "NAR-W07",
+        "type": "unscramble",
+        "words": ["am", "I", "an", "engineering", "student"],
+        "answer": "I am an engineering student"
+      },
+      {
+        "id": "NAR-W08",
+        "type": "unscramble",
+        "words": ["classroom", "is", "room", "101", "The"],
+        "answer": "The classroom is room 101"
+      },
+      {
+        "id": "NAR-W09",
+        "type": "unscramble",
+        "words": ["are", "We", "happy", "today"],
+        "answer": "We are happy today"
+      },
+      {
+        "id": "NAR-W10",
+        "type": "unscramble",
+        "words": ["is", "He", "a", "student", "too"],
+        "answer": "He is a student too"
+      }
+    ]
+  }
+}
